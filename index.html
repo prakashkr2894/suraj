@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form &amp; Grain — Furniture Portfolio</title>
+    <meta
+      name="description"
+      content="Form &amp; Grain is a responsive static furniture portfolio showcasing illustrative residential concepts in solid timber, woven textiles, and architectural joinery."
+    />
+    <meta name="theme-color" content="#f5f1eb" />
+    <meta property="og:title" content="Form &amp; Grain — Furniture Portfolio" />
+    <meta
+      property="og:description"
+      content="Illustrative furniture concepts and bespoke studio services crafted around honest timber, calm proportions, and lasting joinery."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1917'/%3E%3Cpath d='M7 9h18v3H10v5h11v3H10v7H7V9zm11 11h7v7h-7v-7z' fill='%23f5f1eb'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Form and Grain home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-wordmark">FORM &amp; GRAIN</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#work">Concepts</a></li>
+            <li><a class="nav-link" href="#craft">Craft</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="#contact">Enquire</a></li>
+          </ul>
+          <a
+            class="btn btn-outline nav-cta"
+            href="mailto:hello@example.com?subject=Furniture%20Enquiry%20%E2%80%94%20Form%20%26%20Grain"
+          >
+            hello@example.com
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Furniture Portfolio &middot; Sample Studio</p>
+            <h1 id="hero-title">
+              Quiet furniture shaped around <em>proportion</em> and grain.
+            </h1>
+            <p class="hero-lead">
+              Form &amp; Grain presents a sample furniture portfolio focused on calm
+              residential interiors, solid timber surfaces, and tactile natural upholstery.
+              Replace this sample identity and illustrative concepts with your completed work.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">Explore concepts</a>
+              <a
+                class="btn btn-ghost"
+                href="mailto:hello@example.com?subject=Project%20Brief%20%E2%80%94%20Form%20%26%20Grain"
+              >
+                Enquire by email
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+            <p class="disclosure-line">
+              Portfolio template: photography and room schemes shown below are illustrative
+              concepts, not commissioned client projects.
+            </p>
+          </div>
+
+          <figure class="hero-media">
+            <div class="image-frame hero-frame">
+              <img
+                src="assets/living-room.jpg"
+                alt="Warm contemporary living room with low upholstered sofa, timber shelving, and soft daylight"
+                width="1600"
+                height="1200"
+                fetchpriority="high"
+              />
+            </div>
+            <figcaption class="media-caption">
+              <span>Harbor Living Room</span>
+              <span>Illustrative concept &middot; Reference photograph</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work" aria-labelledby="work-title">
+        <div class="container">
+          <div class="section-header work-header">
+            <div>
+              <p class="eyebrow">Selected Work</p>
+              <h2 id="work-title">Four illustrative concepts</h2>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Filter concepts by room category">
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="living"
+                aria-pressed="false"
+              >
+                Living
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="dining"
+                aria-pressed="false"
+              >
+                Dining
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="bedroom"
+                aria-pressed="false"
+              >
+                Bedroom
+              </button>
+            </div>
+          </div>
+
+          <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+          <div class="projects-grid" id="projects-grid">
+            <article class="project-card" data-category="living">
+              <button
+                type="button"
+                class="project-trigger"
+                data-project-id="harbor-living"
+                aria-haspopup="dialog"
+                aria-controls="project-dialog"
+              >
+                <div class="image-frame project-frame">
+                  <img
+                    src="assets/living-room.jpg"
+                    alt="Living room concept combining deep modular seating, pale plaster walls, and built-in wood accents"
+                    width="1600"
+                    height="1200"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-meta">
+                  <div class="project-meta-top">
+                    <span class="project-category">Living</span>
+                    <span class="project-tag">Illustrative concept</span>
+                  </div>
+                  <h3>Harbor Living Room</h3>
+                  <p class="project-summary">
+                    Low-slung upholstered seating anchored by a matte timber media wall and soft neutral textiles.
+                  </p>
+                  <span class="project-link-label">Inspect concept <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </button>
+            </article>
+
+            <article class="project-card" data-category="living">
+              <button
+                type="button"
+                class="project-trigger"
+                data-project-id="koto-lounge"
+                aria-haspopup="dialog"
+                aria-controls="project-dialog"
+              >
+                <div class="image-frame project-frame">
+                  <img
+                    src="assets/lounge.jpg"
+                    alt="Minimal lounge arrangement with curved neutral armchair, timber side table, and clean wall paneling"
+                    width="1400"
+                    height="788"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-meta">
+                  <div class="project-meta-top">
+                    <span class="project-category">Living</span>
+                    <span class="project-tag">Illustrative concept</span>
+                  </div>
+                  <h3>Koto Lounge Study</h3>
+                  <p class="project-summary">
+                    A compact reading corner pairing soft boucl&eacute; forms with low oak tables and diffused daylight.
+                  </p>
+                  <span class="project-link-label">Inspect concept <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </button>
+            </article>
+
+            <article class="project-card" data-category="dining">
+              <button
+                type="button"
+                class="project-trigger"
+                data-project-id="alder-dining"
+                aria-haspopup="dialog"
+                aria-controls="project-dialog"
+              >
+                <div class="image-frame project-frame">
+                  <img
+                    src="assets/dining.jpg"
+                    alt="Minimal dining space with long dark wooden dining table, sculpted chairs, and linear lighting"
+                    width="1400"
+                    height="788"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-meta">
+                  <div class="project-meta-top">
+                    <span class="project-category">Dining</span>
+                    <span class="project-tag">Illustrative concept</span>
+                  </div>
+                  <h3>Alder Dining Pavilion</h3>
+                  <p class="project-summary">
+                    A generous solid-wood table proportioned for gathering, framed by sculpted chairs and quiet pendant light.
+                  </p>
+                  <span class="project-link-label">Inspect concept <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </button>
+            </article>
+
+            <article class="project-card" data-category="bedroom">
+              <button
+                type="button"
+                class="project-trigger"
+                data-project-id="soren-bedroom"
+                aria-haspopup="dialog"
+                aria-controls="project-dialog"
+              >
+                <div class="image-frame project-frame">
+                  <img
+                    src="assets/bedroom.jpg"
+                    alt="Serene bedroom concept with upholstered low bed, layered linen bedding, and muted warm walls"
+                    width="1400"
+                    height="1400"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-meta">
+                  <div class="project-meta-top">
+                    <span class="project-category">Bedroom</span>
+                    <span class="project-tag">Illustrative concept</span>
+                  </div>
+                  <h3>Soren Quiet Bedroom</h3>
+                  <p class="project-summary">
+                    Restrained platform bed joinery softened with washed linen, warm plaster tones, and understated bedside lighting.
+                  </p>
+                  <span class="project-link-label">Inspect concept <span aria-hidden="true">&rarr;</span></span>
+                </div>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section craft-section" id="craft" aria-labelledby="craft-title">
+        <div class="container craft-grid">
+          <figure class="craft-media">
+            <div class="image-frame craft-frame">
+              <img
+                src="assets/detail.jpg"
+                alt="Close-up architectural interior detail showing matte wall finish, minimal lighting, and calm shadow lines"
+                width="1200"
+                height="803"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="media-caption">
+              <span>Material &amp; light study</span>
+              <span>Reference photograph</span>
+            </figcaption>
+          </figure>
+
+          <div class="craft-copy">
+            <p class="eyebrow">Materials &amp; Approach</p>
+            <h2 id="craft-title">Honest surfaces designed to age gracefully.</h2>
+            <p class="body-copy">
+              Each piece in this sample framework is intended to foreground natural material
+              honesty over ornament: visible timber grain, repairable oil finishes, and
+              calm silhouettes scaled carefully to real rooms.
+            </p>
+            <dl class="pillars-list">
+              <div class="pillar-item">
+                <dt>Timber selection</dt>
+                <dd>
+                  Solid boards and matched veneers chosen for grain continuity across doors,
+                  tabletops, and exposed edges.
+                </dd>
+              </div>
+              <div class="pillar-item">
+                <dt>Tactile finishes</dt>
+                <dd>
+                  Low-sheen hardwax oils, lime-washed tones, and woven upholstery selected for
+                  everyday wear and easy maintenance.
+                </dd>
+              </div>
+              <div class="pillar-item">
+                <dt>Clear documentation</dt>
+                <dd>
+                  Proportions, elevations, and finish swatches reviewed ahead of production so
+                  decisions stay grounded before fabrication begins.
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services" aria-labelledby="services-title">
+        <div class="container services-grid">
+          <div class="services-intro">
+            <p class="eyebrow">Services &amp; Process</p>
+            <h2 id="services-title">From room brief to finished piece.</h2>
+            <p class="body-copy">
+              Confirm these sample service and process descriptions reflect your own studio
+              workflow before presenting this portfolio to prospective clients.
+            </p>
+          </div>
+
+          <div class="accordion" id="services-accordion">
+            <div class="accordion-item">
+              <h3>
+                <button
+                  type="button"
+                  class="accordion-trigger"
+                  id="acc-btn-1"
+                  aria-expanded="true"
+                  aria-controls="acc-panel-1"
+                >
+                  <span>01 &mdash; Bespoke furniture commissions</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="accordion-panel"
+                id="acc-panel-1"
+                role="region"
+                aria-labelledby="acc-btn-1"
+              >
+                <p>
+                  Made-to-measure dining tables, credenzas, shelving, seating frames, and bed
+                  platforms sized to your floor plan, circulation space, and daily habits.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button
+                  type="button"
+                  class="accordion-trigger"
+                  id="acc-btn-2"
+                  aria-expanded="false"
+                  aria-controls="acc-panel-2"
+                >
+                  <span>02 &mdash; Room composition &amp; material pairing</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="accordion-panel"
+                id="acc-panel-2"
+                role="region"
+                aria-labelledby="acc-btn-2"
+                hidden
+              >
+                <p>
+                  Cohesive palette guidance aligning timber species, upholstery weaves, stone
+                  accents, and lighting proportions across living, dining, and sleeping spaces.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button
+                  type="button"
+                  class="accordion-trigger"
+                  id="acc-btn-3"
+                  aria-expanded="false"
+                  aria-controls="acc-panel-3"
+                >
+                  <span>03 &mdash; Process: brief, drawings &amp; samples</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="accordion-panel"
+                id="acc-panel-3"
+                role="region"
+                aria-labelledby="acc-btn-3"
+                hidden
+              >
+                <p>
+                  Every commission begins with a written brief and site dimensions, followed by
+                  dimensioned drawings, finish samples, and clear scheduling prior to making.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3>
+                <button
+                  type="button"
+                  class="accordion-trigger"
+                  id="acc-btn-4"
+                  aria-expanded="false"
+                  aria-controls="acc-panel-4"
+                >
+                  <span>04 &mdash; Care, placement &amp; longevity</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div
+                class="accordion-panel"
+                id="acc-panel-4"
+                role="region"
+                aria-labelledby="acc-btn-4"
+                hidden
+              >
+                <p>
+                  Practical delivery coordination and simple oil-finish care notes help solid
+                  wood pieces settle comfortably into changing indoor humidity over time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+          <div class="contact-copy">
+            <p class="eyebrow">Enquiries</p>
+            <h2 id="contact-title">Start a conversation about your space.</h2>
+            <p class="body-copy">
+              Share rough dimensions, room photographs, or pieces you are considering. Links
+              open your default email application directly—no information is stored or
+              submitted through a server.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a
+              class="btn btn-primary btn-large"
+              href="mailto:hello@example.com?subject=New%20Furniture%20Enquiry%20%E2%80%94%20Form%20%26%20Grain"
+            >
+              Email hello@example.com
+            </a>
+            <button
+              type="button"
+              class="btn btn-outline btn-large"
+              id="copy-email-btn"
+              data-email="hello@example.com"
+            >
+              Copy email address
+            </button>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand brand-light">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-wordmark">FORM &amp; GRAIN</span>
+          </div>
+          <p class="footer-note">
+            Sample static furniture portfolio. All room schemes shown are illustrative
+            concepts paired with Unsplash reference photographs for demonstration and do not
+            depict completed work by this sample studio.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="#work">Illustrative Concepts</a></li>
+            <li><a href="#craft">Materials &amp; Approach</a></li>
+            <li><a href="#services">Services &amp; Process</a></li>
+            <li><a href="#contact">Enquiries</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Contact</h2>
+          <ul class="footer-links">
+            <li>
+              <a href="mailto:hello@example.com?subject=Portfolio%20Enquiry%20%E2%80%94%20Form%20%26%20Grain">
+                hello@example.com
+              </a>
+            </li>
+            <li class="footer-muted">Static site &middot; Email enquiries only</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Form &amp; Grain (Sample Template).</p>
+        <p>Replace sample copy, email, and photography before client presentation.</p>
+      </div>
+    </footer>
+
+    <dialog
+      class="project-dialog"
+      id="project-dialog"
+      aria-labelledby="dialog-title"
+      aria-describedby="dialog-description"
+    >
+      <div class="dialog-surface">
+        <button
+          type="button"
+          class="dialog-close"
+          id="dialog-close"
+          aria-label="Close concept details"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="dialog-layout">
+          <div class="dialog-media">
+            <img id="dialog-image" src="" alt="" width="1400" height="1000" />
+          </div>
+
+          <div class="dialog-content">
+            <div class="dialog-meta-top">
+              <span class="project-category" id="dialog-category"></span>
+              <span class="project-tag">Illustrative concept</span>
+            </div>
+            <h2 id="dialog-title"></h2>
+            <p class="dialog-description" id="dialog-description"></p>
+
+            <dl class="dialog-specs" id="dialog-specs"></dl>
+
+            <p class="dialog-disclaimer">
+              Reference photography and sample specifications shown for layout demonstration.
+            </p>
+
+            <div class="dialog-actions">
+              <a class="btn btn-primary" id="dialog-enquiry-link" href="mailto:hello@example.com">
+                Enquire about this concept
+              </a>
+              <button type="button" class="btn btn-ghost" id="dialog-dismiss-btn">
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
